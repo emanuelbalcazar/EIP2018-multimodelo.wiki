@@ -1,1 +1,0 @@
-Bienvenido al curso de introducción a bases de datos multimodelo!
